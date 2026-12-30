@@ -1,0 +1,4 @@
+data/Telco-Customer-Churn.csv -text
+data/LICENSE.txt -text
+*.png binary
+*.pdf binary
